@@ -12,3 +12,4 @@ Ansible can't be directly installed on Windows, since a lot of Ansible features 
 1. `sudo apt-get update` to update all packages in sources list [read](https://linux.die.net/man/8/apt-get)
 2. `apt list --installed | grep python` to check if python is installed
 3. `python3 -m pip install ansible` to install ansible. 🤞
+4. `ansible --version` to verify installation.
