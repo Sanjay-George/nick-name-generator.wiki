@@ -1,15 +1,15 @@
-## File / Folders
+## Basics
+### File / Folders
 * `/path` - starts from root 
 * `path` - starts from current directory
 * `cd $HOME` - to navigate to home directory, if stored in env variable `$HOME`
 * `cat <filename` - to read a file
 
-### Creating new file and write
+### Creating new file and writing to it
 * `touch /path/to/file` for an empty file
 * `somecommand > /path/to/file` for a file containing the output of some command. Example: `echo "This is some text" > randomtext.txt`
 * `nano /path/to/file` for opening a file. If file doesn't exist, nano will create the file while saving.
 
-## Other Basics
 ### Echo
 * `echo <something>` - to print out something
 
