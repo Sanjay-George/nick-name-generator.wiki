@@ -30,3 +30,9 @@ A collection of tools used to install, update, remove, and otherwise manage soft
 * `ifconfig` - to view configuration of network interfaces
 * `curl ifconfig.me` - to get public ip
 
+## SSH 
+* `ssh-keygen` to generate key
+* `chmod 600 ~/.ssh/id_rsa` to make the key read/write by only current user. [link](https://stackoverflow.com/questions/9270734/ssh-permissions-are-too-open)
+* `ssh -i <private-key-path> <username>@<ipaddress>` to SSH into the machine with specified username and private key
+* * eg: `ssh -i ~/.ssh/ansible-vockey admin@54.197.70.96`
+
