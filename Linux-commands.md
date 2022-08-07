@@ -35,4 +35,5 @@ A collection of tools used to install, update, remove, and otherwise manage soft
 * `chmod 600 ~/.ssh/id_rsa` to make the key read/write by only current user. [link](https://stackoverflow.com/questions/9270734/ssh-permissions-are-too-open)
 * `ssh -i <private-key-path> <username>@<ipaddress>` to SSH into the machine with specified username and private key
 * * eg: `ssh -i ~/.ssh/ansible-vockey admin@54.197.70.96`
+* Setting up SSH config [link 1 - so](https://stackoverflow.com/questions/56287059/how-to-set-up-an-ssh-config-file-for-beginners) [link 2 - linuxize](https://linuxize.com/post/using-the-ssh-config-file/) 
 
